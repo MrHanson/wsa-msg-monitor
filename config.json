@@ -1,0 +1,30 @@
+{
+  "keywords": [
+    "urgent",
+    "important",
+    "alert",
+    "通知"
+  ],
+  "targetChats": {
+    "groups": [],
+    "contacts": []
+  },
+  "sessionName": "wsa-session",
+  "outputFormat": "console",
+  "webhookUrl": null,
+  "persistence": {
+    "enabled": true,
+    "storageType": "sqlite",
+    "sqlitePath": "./messages.db",
+    "jsonPath": "./messages.json",
+    "retentionDays": 30
+  },
+  "webhook": {
+    "enabled": false,
+    "url": null,
+    "batchSize": 10,
+    "flushIntervalMs": 60000,
+    "maxRetries": 3,
+    "retryDelayMs": 5000
+  }
+}

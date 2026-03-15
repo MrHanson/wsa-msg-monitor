@@ -1,0 +1,60 @@
+# Logs
+*.log
+*.gz
+*.zip
+*.tar.gz
+*.rar
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Node.js
+node_modules/
+package-lock.json
+
+# IDEs and editors
+.idea/
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Browser cache
+.cache/
+history.json
+
+# Database files
+*.db
+*.sqlite
+
+# Build artifacts
+dist/
+build/
+out/
+
+# Configuration files
+.env
+*.conf
+
+# Miscellaneous
+*.DS_Store
+*.swp
+*.bak
+*.orig
+*.rej
+*.lock
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# NPM
+npm-debug.log
+yarn-error.log
+
+# session
+wsa-session
